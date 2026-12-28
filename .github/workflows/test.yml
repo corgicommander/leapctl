@@ -17,7 +17,6 @@ jobs:
         include:
           - { os: ubuntu-latest, ruby: "2.6" }
           - { os: ubuntu-latest, ruby: "3.4" }
-          - { os: macos-latest, ruby: "3.4" }
     steps:
       - uses: actions/checkout@v4
       - uses: ruby/setup-ruby@v1
