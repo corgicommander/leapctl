@@ -1,3 +1,5 @@
+AI disclosure: This project was developed with the assistance of AI tools (Claude Opus 5.5).
+
 # leapctl
 
 > Written with [Claude Code](https://claude.com/claude-code), and tested command by command on a real
